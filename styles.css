@@ -300,3 +300,13 @@ main{padding-bottom:120px}
 /* Match project titles to the work-row titles */
 .proj h3{font:500 1rem/1.4 Geist,system-ui,sans-serif;letter-spacing:0}
 .proj p{font-size:.9rem}
+
+.pk {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform .4s cubic-bezier(.2,.8,.2,1);
+}
+
+.proj:hover .pk {
+  transform: translateY(-1.5px) scale(1.08);
+}
