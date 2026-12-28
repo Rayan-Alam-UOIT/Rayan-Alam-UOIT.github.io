@@ -31,7 +31,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 #theme:hover{color:var(--fg);border-color:var(--mut);transform:rotate(25deg)}
 h1{font:400 clamp(3rem,13vw,5.2rem)/.95 "Instrument Serif",serif;letter-spacing:-.02em;margin-bottom:20px}
 h1 i{color:var(--accent)}
-.lede{color:var(--mut);max-width:30em}
+.lede{color:var(--mut)}
 .lede a{color:var(--fg);border-bottom:1px solid var(--line);transition:border-color .3s}
 .lede a:hover{border-color:var(--accent)}
 /* ===== 4. SECTIONS (later overridden into cards, see section 9) ===== */
@@ -310,3 +310,8 @@ main{padding-bottom:120px}
 .proj:hover .pk {
   transform: translateY(-1.5px) scale(1.08);
 }
+
+/* ===== 23. LINKED WORK ROWS ===== */
+.row b::after{content:"↗";display:inline-block;margin-left:.4rem;font:400 .78rem "Geist Mono",monospace;color:var(--mut);transition:color .3s,transform .3s}
+a.row:hover b::after,a.row:focus-visible b::after{color:var(--accent);transform:translate(2px,-2px)}
+a.row:focus-visible::before{width:100%}
